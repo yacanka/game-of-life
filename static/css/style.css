@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #121212;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    max-width: 1000px;
+    width: 100%;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    color: #00ff88;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.controls {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.startBtn {
+    background: #00ff88;
+    color: #121212;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+.startBtn:hover {
+    background: #00cc77;
+    transform: scale(1.05);
+}
+
+.stopBtn {
+    background: #ff4d4d;
+    color: #fff;
+}
+
+.stopBtn:hover {
+    background: #e60000;
+}
+
+#clearBtn {
+    background: #444;
+    color: #fff;
+}
+
+#clearBtn:hover {
+    background: #666;
+}
+
+#gameCanvas {
+    border: 2px solid #333;
+    background: #000;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+}
+
+label {
+    font-weight: 600;
+    color: #ccc;
+    padding: 10px 0px 0px 10px;
+  }
+  
+  select {
+    padding: 6px;
+    font-size: 1em;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: #222;
+    color: #fff;
+    min-width: 100px;
+  }

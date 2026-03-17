@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game of Life</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Conway's Game of Life</h1>
+
+        <!-- Kontroller -->
+        <div class="controls">
+            <label for="gridSize">Grid Size:</label>
+            <select id="gridSize">
+                <option value="10">10 × 10</option>
+                <option value="50">50 × 50</option>
+                <option value="100" selected>100 × 100</option>
+                <option value="200">200 × 200</option>
+            </select>
+
+            <label for="brushSize">Brush Size:</label>
+            <select id="brushSize">
+                <option value="1">1×1</option>
+                <option value="3">3×3</option>
+                <option value="5">5×5</option>
+            </select>
+
+            <label for="brushPattern">Brush Pattern:</label>
+            <select id="brushPattern">
+                <option value="none">None</option>
+                <option value="glider">Glider</option>
+                <option value="blinker">Blinker</option>
+            </select>
+
+            <label for="speed">Speed:</label>
+            <select id="speed">
+                <option value="1000">Very Slow</option>
+                <option value="400">Slow</option>
+                <option value="100" selected>Normal</option>
+                <option value="50">Fast</option>
+                <option value="20">Very Fast</option>
+            </select>
+
+            <button id="toggleBtn">Start</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+
+</html>
